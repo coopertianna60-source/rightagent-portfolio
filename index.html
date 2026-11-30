@@ -34,19 +34,19 @@ nav a {
 .hero {
     background: linear-gradient(135deg, #0b1f3a, #174b85);
     color: white;
-    padding: 90px 8%;
+    padding: 80px 8%;
 }
 .hero h1 {
-    font-size: clamp(40px, 7vw, 70px);
+    font-size: clamp(40px, 7vw, 75px);
     margin: 10px 0;
 }
 .hero p {
-    max-width: 650px;
+    max-width: 750px;
 }
 section {
     max-width: 1100px;
     margin: auto;
-    padding: 45px 25px;
+    padding: 40px 25px;
 }
 h2 {
     font-size: 30px;
@@ -77,6 +77,7 @@ h2 {
     border-radius: 7px;
     text-decoration: none;
     font-weight: bold;
+    margin: 10px 0;
 }
 .button:hover {
     background: #0b1f3a;
@@ -85,11 +86,28 @@ a:focus-visible {
     outline: 3px solid #e5a62b;
     outline-offset: 4px;
 }
-.preview {
-    background: #e2ebf7;
-    padding: 65px 20px;
-    text-align: center;
+.product-image {
+    width: 100%;
+    border-radius: 14px;
+    border: 1px solid #dce5f0;
+    box-shadow: 0 8px 25px #00000015;
+}
+video, iframe {
+    width: 100%;
+    border: none;
     border-radius: 12px;
+    background: #000;
+    aspect-ratio: 16/9;
+}
+video {
+    object-fit: contain;
+}
+.media-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 14px;
+    border: 1px solid #dce5f0;
 }
 .skills {
     display: flex;
@@ -117,7 +135,8 @@ footer {
     <div>
         <a href="#about">About</a>
         <a href="#product">Product</a>
-        <a href="#resources">Resources</a>
+        <a href="#resources">Videos</a>
+        <a href="#responsible-ai">Responsible AI</a>
         <a href="#skills">Skills</a>
     </div>
 </nav>
@@ -125,35 +144,53 @@ footer {
 <header class="hero" id="home">
     <p class="eyebrow">Professional Portfolio | AI & Innovation</p>
     <h1>RIGHTAGENT</h1>
+
     <h2 style="color:white;">
         Connecting people with the right insurance
         and the right agent.
     </h2>
+
     <p>
-        An AI-powered insurance platform designed to
-        simplify insurance education, protect consumer
-        privacy, and connect individuals with licensed
-        insurance professionals.
+        An AI-powered insurance platform designed to simplify
+        insurance education, prioritize consumer privacy,
+        and connect individuals with licensed insurance agents.
     </p>
-    <a class="button" href="#product">Discover RIGHTAGENT</a>
+
+    <a class="button"
+       href="https://remix-rightagent-6790.ai.studio"
+       target="_blank" rel="noopener noreferrer">
+       Explore RIGHTAGENT
+    </a>
 </header>
+
+<main>
 
 <section id="about">
     <p class="eyebrow">Meet the Creator</p>
     <h2>About Me</h2>
+
     <div class="card">
         <h3>Tianna Cooper</h3>
+
         <p>
-            Criminology Student | Aspiring Attorney |
-            Insurance Professional
+            <strong>
+                Criminology Student | Aspiring Attorney |
+                Insurance & Technology
+            </strong>
         </p>
+
         <p>
-            I am a junior at Barry University with
-            interests in law, insurance, entrepreneurship,
-            and technology. I bring critical thinking,
-            industry knowledge, and problem-solving skills
-            to the development of solutions that address
-            real-world challenges.
+            I am a junior at Barry University majoring in
+            Criminology with aspirations of becoming an attorney.
+            My professional interests include law, insurance,
+            entrepreneurship, and technology.
+        </p>
+
+        <p>
+            I bring critical thinking, insurance knowledge,
+            creativity, and problem-solving skills to the
+            development of solutions that address real-world
+            challenges.
         </p>
     </div>
 </section>
@@ -162,72 +199,117 @@ footer {
     <p class="eyebrow">Featured Project</p>
     <h2>Introducing RIGHTAGENT</h2>
 
-    <div class="preview">
-        <h2>RIGHTAGENT</h2>
-        <p>Product screenshot to be added</p>
-    </div>
+    <img class="product-image"
+         src="rightagent.png"
+         alt="Screenshot of the RIGHTAGENT insurance platform homepage.">
 
     <h3>The Problem</h3>
+
     <p>
-        Searching for insurance can be confusing and
-        overwhelming. Consumers often struggle to
-        understand their options and may experience
-        unwanted calls or solicitation.
+        Searching for insurance can be confusing and overwhelming.
+        Consumers often struggle to understand insurance terminology,
+        compare their options, and find suitable agents without
+        experiencing unwanted solicitation.
     </p>
 
     <h3>The Solution</h3>
+
     <p>
-        RIGHTAGENT provides a centralized platform
-        where consumers can learn about insurance,
-        explore their options, ask questions, and
-        connect with licensed insurance agents based
-        on their individual needs.
+        RIGHTAGENT is designed for individuals seeking life insurance,
+        health insurance, and annuities. The platform combines
+        AI-powered education with access to licensed insurance
+        professionals, helping consumers make more informed decisions.
     </p>
 
     <h3>My Human Contribution</h3>
+
     <p>
-        I applied my insurance industry knowledge
-        to establish product requirements, develop
-        educational features, and prioritize consumer
-        privacy and agent verification.
+        I applied my insurance industry knowledge to establish
+        product requirements, design educational features,
+        and prioritize consumer privacy, agent verification,
+        and accessibility.
     </p>
 
-    <p>Product access link to be added.</p>
+    <a class="button"
+       href="https://remix-rightagent-6790.ai.studio"
+       target="_blank" rel="noopener noreferrer">
+       Launch RIGHTAGENT
+    </a>
+
+    <p>
+        Explore the insurance education tools, AI assistant,
+        and agent-matching experience.
+    </p>
 </section>
 
 <section id="resources">
     <p class="eyebrow">Explore the Project</p>
-    <h2>Product Resources</h2>
+    <h2>Product Videos & Resources</h2>
 
-    <div class="grid">
-        <article class="card">
-            <h3>Marketing Video</h3>
-            <p>
-                Discover how RIGHTAGENT addresses
-                challenges faced by insurance consumers
-                and agents.
-            </p>
-            <p>Video link to be added.</p>
-        </article>
+    <article class="media-card">
+        <h3>Marketing Video</h3>
+        <h4>RIGHTAGENT — Two Lives. One Connection.</h4>
 
-        <article class="card">
-            <h3>Instructional Guide</h3>
-            <p>
-                Learn how to navigate RIGHTAGENT
-                and explore its features.
-            </p>
-            <p>Guide link to be added.</p>
-        </article>
+        <p>
+            Discover how RIGHTAGENT addresses challenges
+            experienced by both insurance consumers and agents.
+        </p>
 
-        <article class="card">
-            <h3>One-Minute Defense</h3>
-            <p>
-                Explore the reasoning behind my design
-                decisions and responsible use of AI.
-            </p>
-            <p>Recording link to be added.</p>
-        </article>
-    </div>
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/YJOuoR76KFE"
+            title="RIGHTAGENT marketing video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+
+        <a class="button"
+           href="https://youtu.be/YJOuoR76KFE"
+           target="_blank" rel="noopener noreferrer">
+           Watch on YouTube
+        </a>
+
+        <p><small>Contains AI-generated media.</small></p>
+    </article>
+
+    <article class="media-card">
+        <h3>Instructional Guide</h3>
+
+        <p>
+            Learn how to navigate RIGHTAGENT, explore its
+            features, and connect with insurance professionals.
+        </p>
+
+        <video controls playsinline preload="metadata"
+               aria-label="RIGHTAGENT instructional guide">
+            <source src="guide.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <a class="button" href="guide.mp4">
+            Open Instructional Guide
+        </a>
+    </article>
+
+    <article class="media-card">
+        <h3>One-Minute Defense</h3>
+
+        <p>
+            Hear my reasoning behind an important design decision:
+            using AI to educate consumers while preserving
+            the role of licensed insurance professionals.
+        </p>
+
+        <video controls playsinline preload="metadata"
+               aria-label="RIGHTAGENT One-Minute Defense">
+            <source src="defense.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+
+        <a class="button" href="defense.mp4">
+            Open One-Minute Defense
+        </a>
+    </article>
 </section>
 
 <section id="responsible-ai">
@@ -235,11 +317,12 @@ footer {
     <h2>Responsible AI Use</h2>
 
     <div class="grid">
+
         <article class="card">
             <h3>AI Contribution</h3>
             <p>
                 AI supported application development,
-                interface design, content generation,
+                interface design, educational content,
                 and multimedia production.
             </p>
         </article>
@@ -248,21 +331,22 @@ footer {
             <h3>Human Contribution</h3>
             <p>
                 I established the product's purpose,
-                contributed insurance knowledge,
-                and made decisions about privacy,
-                functionality, and user experience.
+                contributed insurance knowledge, and made
+                decisions about privacy, functionality,
+                and user experience.
             </p>
         </article>
 
         <article class="card">
-            <h3>Important Limitation</h3>
+            <h3>Human Judgment</h3>
             <p>
-                AI-generated insurance information
-                should be verified. RIGHTAGENT is
-                designed to educate consumers, not
-                replace licensed insurance professionals.
+                I chose to use AI as an educational resource
+                rather than a replacement for licensed
+                insurance professionals. AI-generated insurance
+                information should be independently verified.
             </p>
         </article>
+
     </div>
 </section>
 
@@ -281,21 +365,18 @@ footer {
         <span>Multimedia Communication</span>
         <span>Problem-Solving</span>
         <span>Entrepreneurship</span>
+        <span>Website Development</span>
+        <span>GitHub Repository Management</span>
     </div>
 </section>
 
-<section>
-    <h2>GitHub Repository</h2>
-    <p>
-        Technical documentation and product source
-        code may be made available here following
-        a privacy and security review.
-    </p>
-</section>
+</main>
 
 <footer>
-    <p>Tianna Cooper | Professional Portfolio</p>
-    <p>RIGHTAGENT &copy; 2026</p>
+    <h3>Tianna Cooper</h3>
+    <p>Barry University | Criminology</p>
+    <p>Professional Portfolio | RIGHTAGENT</p>
+    <p>&copy; 2026 Tianna Cooper</p>
 </footer>
 
 </body>
